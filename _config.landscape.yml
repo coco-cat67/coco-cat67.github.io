@@ -1,0 +1,11 @@
+# 覆盖 landscape 主题的默认配置（Hexo 会自动合并 themes/landscape/_config.yml）
+
+
+# 顶部横幅副标题
+subtitle: 订单 · 交期 · 发运 · 售后
+
+# 文章摘要处的「阅读全文」
+excerpt_link: 阅读全文
+
+# 页脚版权
+copyright: 外贸工作台 · 数据仅保存在浏览器本地
