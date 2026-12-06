@@ -53,3 +53,21 @@ _config.landscape.yml 主题覆盖配置
 
 工作台是单文件应用，直接编辑 `source/dashboard/index.html` 即可；改完重新 `hexo generate` 并部署。
 示例数据在文件内的 `seed()` 函数中，可替换成自己的真实订单。
+
+## 发布失败的备用方案
+
+如果 `hexo deploy` 报 `CONNECT tunnel failed` / `Empty reply from server`（代理或网络抖动导致 git push 不通），改用 GitHub API 发布：
+
+```bash
+npx hexo generate
+GH_TOKEN=$(gh auth token) node scripts/publish-gh-pages.js
+```
+
+该脚本通过 Git Data API 把 `public/` 直接写成 `gh-pages` 分支，不依赖 git push。
+
+## 线上地址
+
+- 站点：https://coco-cat67.github.io/
+- 工作台：https://coco-cat67.github.io/dashboard/
+- 仓库：https://github.com/coco-cat67/coco-cat67.github.io
+
